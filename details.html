@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Car Details</title>
+
+  <link rel="stylesheet" href="./style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+
+  <!-- HEADER (тот же) -->
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="./index.html">
+        <span class="brand__icon"><i class="fa-solid fa-car-side"></i></span>
+        <span class="brand__text">Car Rental</span>
+      </a>
+
+      <nav class="menu">
+        <a class="menu__link" href="./index.html">Home</a>
+        <a class="menu__link" href="./index.html#vehicles">Vehicles</a>
+        <a class="menu__link" href="./details.html">Details</a>
+        <a class="menu__link" href="./index.html#about">About Us</a>
+        <a class="menu__link" href="./index.html#contact">Contact Us</a>
+      </nav>
+
+      <a class="help" href="tel:+9962471680">
+        <span class="help__icon"><i class="fa-solid fa-phone"></i></span>
+        <span class="help__text">
+          <small>Need help?</small>
+          <strong>+996 247-1680</strong>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <!-- PAGE -->
+  <main class="details">
+    <div class="container">
+      <section class="details__grid">
+
+        <!-- LEFT: CAR PREVIEW -->
+        <div class="details__left">
+          <div class="details__title">
+            <h1>BMW</h1>
+            <div class="details__price">
+              <span class="details__priceValue">$25</span>
+              <span class="details__priceSub">/ day</span>
+            </div>
+          </div>
+
+          <div class="details__heroImg">
+            <!-- поставь свою картинку -->
+            <img src="static/imgs/car-placeholder.png" alt="BMW" />
+          </div>
+
+          <div class="details__thumbs">
+            <button class="thumb is-active" type="button" aria-label="thumb 1">
+              <img src="static/imgs/thumb1.jpg" alt="" />
+            </button>
+            <button class="thumb" type="button" aria-label="thumb 2">
+              <img src="static/imgs/thumb2.jpg" alt="" />
+            </button>
+            <button class="thumb" type="button" aria-label="thumb 3">
+              <img src="static/imgs/thumb3.jpg" alt="" />
+            </button>
+          </div>
+        </div>
+
+        <!-- RIGHT: SPEC + EQUIPMENT -->
+        <div class="details__right">
+          <h2 class="details__sectionTitle">Technical Specification</h2>
+
+          <div class="spec">
+            <div class="spec__item">
+              <i class="fa-solid fa-gears"></i>
+              <div>
+                <div class="spec__label">Gear Box</div>
+                <div class="spec__value">Automat</div>
+              </div>
+            </div>
+
+            <div class="spec__item">
+              <i class="fa-solid fa-gas-pump"></i>
+              <div>
+                <div class="spec__label">Fuel</div>
+                <div class="spec__value">Petrol</div>
+              </div>
+            </div>
+
+            <div class="spec__item">
+              <i class="fa-solid fa-door-open"></i>
+              <div>
+                <div class="spec__label">Doors</div>
+                <div class="spec__value">2</div>
+              </div>
+            </div>
+
+            <div class="spec__item">
+              <i class="fa-solid fa-snowflake"></i>
+              <div>
+                <div class="spec__label">Air Conditioner</div>
+                <div class="spec__value">Yes</div>
+              </div>
+            </div>
+
+            <div class="spec__item">
+              <i class="fa-solid fa-user"></i>
+              <div>
+                <div class="spec__label">Seats</div>
+                <div class="spec__value">5</div>
+              </div>
+            </div>
+
+            <div class="spec__item">
+              <i class="fa-solid fa-road"></i>
+              <div>
+                <div class="spec__label">Distance</div>
+                <div class="spec__value">500</div>
+              </div>
+            </div>
+          </div>
+
+          <a class="details__cta" href="#">Rent a car</a>
+
+          <h2 class="details__sectionTitle details__sectionTitle--mt">Car Equipment</h2>
+
+          <div class="equip">
+            <ul class="equip__col">
+              <li><i class="fa-solid fa-circle-check"></i> ABS</li>
+              <li><i class="fa-solid fa-circle-check"></i> Air Bags</li>
+              <li><i class="fa-solid fa-circle-check"></i> Cruise Control</li>
+            </ul>
+            <ul class="equip__col">
+              <li><i class="fa-solid fa-circle-check"></i> ABS</li>
+              <li><i class="fa-solid fa-circle-check"></i> Air Bags</li>
+              <li><i class="fa-solid fa-circle-check"></i> Air Conditioner</li>
+            </ul>
+          </div>
+        </div>
+
+      </section>
+    </div>
+  </main>
+
+  <!-- FOOTER (тот же что раньше) -->
+  <footer class="footer">
+    <div class="container footer__grid">
+
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <i class="fa-solid fa-car-side"></i>
+          <span>Car Rental</span>
+        </div>
+
+        <p class="footer__text">
+          Faucibus faucibus pellentesque dictum turpis. Id pellentesque turpis
+          massa a id iaculis in lorem t...
+        </p>
+
+        <div class="footer__socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <div class="footer__colHead">
+          <span class="footer__iconCircle"><i class="fa-solid fa-location-dot"></i></span>
+          <span class="footer__colTitle">Address</span>
+        </div>
+        <p class="footer__colText">Oxford Ave. Cary, NC 27511</p>
+      </div>
+
+      <div class="footer__col">
+        <div class="footer__colHead">
+          <span class="footer__iconCircle"><i class="fa-solid fa-envelope"></i></span>
+          <span class="footer__colTitle">Email</span>
+        </div>
+        <p class="footer__colText">mwigley@yahoo.com</p>
+      </div>
+
+      <div class="footer__col">
+        <div class="footer__colHead">
+          <span class="footer__iconCircle"><i class="fa-solid fa-phone"></i></span>
+          <span class="footer__colTitle">Phone</span>
+        </div>
+        <p class="footer__colText">+53 547-6401</p>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__listTitle">Useful links</h4>
+        <ul class="footer__list">
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Contact us</a></li>
+          <li><a href="#">Gallery</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">F.A.Q</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__listTitle">Vehicles</h4>
+        <ul class="footer__list">
+          <li><a href="#">Sedan</a></li>
+          <li><a href="#">Cabriolet</a></li>
+          <li><a href="#">Pickup</a></li>
+          <li><a href="#">Minivan</a></li>
+          <li><a href="#">SUV</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col footer__download">
+        <h4 class="footer__listTitle">Download App</h4>
+
+        <a class="store-btn" href="#">
+          <span class="store-btn__icon"><i class="fa-brands fa-apple"></i></span>
+          <span class="store-btn__text">
+            <small>Download on the</small>
+            <strong>App Store</strong>
+          </span>
+        </a>
+
+        <a class="store-btn" href="#">
+          <span class="store-btn__icon"><i class="fa-brands fa-google-play"></i></span>
+          <span class="store-btn__text">
+            <small>Get it on</small>
+            <strong>Google Play</strong>
+          </span>
+        </a>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottomInner">
+        <span>© Copyright Car Rental 2024. Design by Figma.guru</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
